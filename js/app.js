@@ -6,7 +6,7 @@ import { calendarHTML } from './calendar.js';
 import { openPalette } from './palette.js';
 
 const $ = (s, r = document) => r.querySelector(s);
-const VERSION = '3.0.0';
+const VERSION = '3.1.0';
 const state = load();
 const save = s => { if (!rawSave(s)) toast('No se pudo guardar: almacenamiento lleno o bloqueado. Exporta una copia ahora.'); };
 let view = 'hoy', filter = 'todas', q = '', snap = null, tag = '', calMonth = dayKey().slice(0, 7), calSel = dayKey(), focus = 0;
