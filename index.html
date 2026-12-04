@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ritmo: organiza tu día</title>
+<meta name="description" content="Tareas, hábitos y notas en una sola app. Funciona sin conexión.">
+<meta name="theme-color" content="#0e7c7b">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ritmo">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta property="og:title" content="Ritmo: organiza tu día">
+<meta property="og:description" content="Tareas, calendario y hábitos en una sola app. Funciona sin conexión y tus datos son tuyos.">
+<meta property="og:type" content="website">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#view">Saltar al contenido</a>
+<div class="app">
+  <aside class="nav" role="navigation" aria-label="Principal">
+    <div class="brand"><svg class="logo" viewBox="0 0 1024 1024" aria-hidden="true"><defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12a39f"/><stop offset="1" stop-color="#0a3d57"/></linearGradient></defs><rect width="1024" height="1024" rx="230" fill="url(#gl)"/><circle cx="512" cy="512" r="250" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="56"/><circle cx="512" cy="512" r="250" fill="none" stroke="#f0b858" stroke-width="56" stroke-linecap="round" stroke-dasharray="1257 1571" transform="rotate(-90 512 512)"/><path d="M400 520l82 82 150-172" fill="none" stroke="#fff" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Ritmo</b></div>
+    <button data-view="hoy" class="on">Hoy</button>
+    <button data-view="calendario">Calendario</button>
+    <button data-view="habitos">Hábitos</button>
+    <button data-view="notas">Notas</button>
+    <button data-view="resumen">Resumen</button>
+    <button data-view="ajustes">Ajustes</button>
+  </aside>
+  <main id="view" tabindex="-1"></main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
